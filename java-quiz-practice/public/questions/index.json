@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-09-21T03:32:17.577Z",
+  "sets": [
+    {
+      "id": "java-professor-style-demo",
+      "title": "교수님 스타일 · 구조 데모",
+      "subject": "Java",
+      "description": "출제 방식 분석 문서에 직접 등장한 예시와 개념으로 구성한 구조 확인용 세트입니다.",
+      "chapters": [
+        "Java 기초",
+        "4과",
+        "5과"
+      ],
+      "questionCount": 6,
+      "professorStyleCount": 5,
+      "updatedAt": "2026-09-21",
+      "file": "questions/java/professor-style-demo.json"
+    }
+  ]
+}

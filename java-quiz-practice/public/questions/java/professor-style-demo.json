@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "java-professor-style-demo",
+  "title": "교수님 스타일 · 구조 데모",
+  "subject": "Java",
+  "description": "출제 방식 분석 문서에 직접 등장한 예시와 개념으로 구성한 구조 확인용 세트입니다.",
+  "chapters": ["Java 기초", "4과", "5과"],
+  "updatedAt": "2026-09-21",
+  "questions": [
+    {
+      "id": "demo-java-001",
+      "type": "multiple",
+      "prompt": "다음 중 자바의 기본 자료형으로 분석 문서에 제시된 것을 모두 고르시오.",
+      "choices": [
+        { "id": "a", "text": "byte", "code": true },
+        { "id": "b", "text": "short", "code": true },
+        { "id": "c", "text": "int", "code": true },
+        { "id": "d", "text": "double", "code": true },
+        { "id": "e", "text": "boolean", "code": true }
+      ],
+      "correctAnswer": ["a", "b", "c", "d", "e"],
+      "explanation": "분석 문서의 4과 자료형 항목에는 byte, short, int, long, float, double, char, boolean이 제시되어 있습니다.",
+      "chapter": "4과",
+      "sourcePage": "출제 방식 분석 문서 §13",
+      "tags": ["professor-style", "review", "exact-number"]
+    },
+    {
+      "id": "demo-java-002",
+      "type": "single",
+      "prompt": "다음 중 Java 실행 흐름에 대한 설명으로 옳은 것은?",
+      "choices": [
+        { "id": "a", "text": "JVM이 .java 파일을 .class 파일로 컴파일한다." },
+        { "id": "b", "text": "Java Compiler가 .class 파일을 실행한다." },
+        { "id": "c", "text": ".java 파일은 컴파일되어 .class 파일이 되고, JVM이 이를 실행한다." },
+        { "id": "d", "text": ".class 파일은 Java 소스코드이다." },
+        { "id": "e", "text": "CPU가 .java 파일을 직접 실행한다." }
+      ],
+      "correctAnswer": ["c"],
+      "explanation": "분석 문서의 실행 흐름 예시는 .java → 컴파일 → .class → JVM → 실행 순서입니다.",
+      "chapter": "Java 기초",
+      "sourcePage": "출제 방식 분석 문서 §6~7",
+      "tags": ["professor-style", "ppt-wording", "trap-word"]
+    },
+    {
+      "id": "demo-java-003",
+      "type": "single",
+      "prompt": "다음 중 JDK 8 이후 unsigned 관련 설명으로 분석 문서의 내용과 일치하는 것은?",
+      "choices": [
+        { "id": "a", "text": "JDK 8부터 unsigned int가 새로운 기본 자료형으로 추가되었다." },
+        { "id": "b", "text": "JDK 8부터 unsigned 방식으로 처리할 수 있는 관련 메소드가 제공된다." },
+        { "id": "c", "text": "Java의 int는 항상 unsigned로 저장된다." },
+        { "id": "d", "text": "unsigned 처리는 long 자료형에서만 가능하다." },
+        { "id": "e", "text": "JDK 8부터 signed int가 제거되었다." }
+      ],
+      "correctAnswer": ["b"],
+      "explanation": "분석 문서는 unsigned int라는 새 기본 자료형이 생긴 것이 아니라, JDK 8부터 unsigned 방식 처리를 위한 관련 메소드가 제공된다고 설명합니다.",
+      "chapter": "4과",
+      "sourcePage": "출제 방식 분석 문서 §13",
+      "tags": ["professor-style", "ppt-wording", "trap-word"]
+    },
+    {
+      "id": "demo-java-004",
+      "type": "multiple",
+      "prompt": "다음 중 5과 입력·출력 관련 설명으로 옳은 것을 모두 고르시오.",
+      "choices": [
+        { "id": "a", "text": "System.in은 입력과 관련된다.", "code": true },
+        { "id": "b", "text": "System.out은 출력과 관련된다.", "code": true },
+        { "id": "c", "text": "nextInt()는 문자열을 입력받는 메소드라고 분석 문서에서 정답으로 설명한다.", "code": true },
+        { "id": "d", "text": "print(), println(), printf()는 모두 출력 관련 메소드이다.", "code": true },
+        { "id": "e", "text": "System.in과 System.out의 역할은 서로 같다.", "code": true }
+      ],
+      "correctAnswer": ["a", "b", "d"],
+      "explanation": "System.in은 입력, System.out은 출력과 관련됩니다. nextInt()가 문자열을 입력받는다는 문장은 분석 문서에서 역할 교환형 오답 예시로 제시됩니다. print/println/printf는 모두 출력 관련 메소드로 제시됩니다.",
+      "chapter": "5과",
+      "sourcePage": "출제 방식 분석 문서 §14",
+      "tags": ["professor-style", "scanner", "review", "trap-word"]
+    },
+    {
+      "id": "demo-java-005",
+      "type": "multiple",
+      "prompt": "다음 중 교수님의 오답 제작 방식으로 분석된 것을 모두 고르시오.",
+      "choices": [
+        { "id": "a", "text": "수량 변경" },
+        { "id": "b", "text": "긍정/부정 변경" },
+        { "id": "c", "text": "주체 또는 대상 변경" },
+        { "id": "d", "text": "관련 개념의 역할 교환" },
+        { "id": "e", "text": "항상 긴 알고리즘 코드를 새로 작성하게 함" }
+      ],
+      "correctAnswer": ["a", "b", "c", "d"],
+      "explanation": "분석의 핵심은 PPT의 참인 문장에서 의미를 결정하는 최소 요소만 바꾸어 자연스러운 오답을 만드는 방식입니다. 긴 알고리즘 작성 중심이라고 분석되지는 않았습니다.",
+      "chapter": "출제 방식",
+      "sourcePage": "출제 방식 분석 문서 §1~12, §18",
+      "tags": ["professor-style", "review", "ppt-wording"]
+    },
+    {
+      "id": "demo-java-006",
+      "type": "single",
+      "prompt": "복수정답 문제를 풀 때 가장 적절한 방법은?",
+      "choices": [
+        { "id": "a", "text": "정답 개수를 먼저 추측한 뒤 그 수만큼 고른다." },
+        { "id": "b", "text": "각 선지를 독립적인 O/X 문제처럼 판단한다." },
+        { "id": "c", "text": "두 개를 골랐으면 나머지는 자동으로 제외한다." },
+        { "id": "d", "text": "가장 긴 선지만 우선 선택한다." },
+        { "id": "e", "text": "Java 키워드가 많이 들어간 선지를 고른다." }
+      ],
+      "correctAnswer": ["b"],
+      "explanation": "분석 문서는 정답 개수를 추측하지 말고 각 선지를 독립적인 O/X 문제처럼 판단한 뒤 O인 선지만 선택하도록 권합니다.",
+      "chapter": "문제 풀이법",
+      "sourcePage": "출제 방식 분석 문서 §16",
+      "tags": ["review"]
+    }
+  ]
+}

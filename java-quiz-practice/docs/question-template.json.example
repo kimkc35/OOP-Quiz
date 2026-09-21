@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "java-chapter-6-7",
+  "title": "6·7과",
+  "subject": "Java",
+  "description": "6·7과 연습 문제",
+  "chapters": ["6과", "7과"],
+  "updatedAt": "2026-09-21",
+  "questions": [
+    {
+      "id": "java-6-001",
+      "type": "multiple",
+      "prompt": "다음 중 옳은 것을 모두 고르시오.",
+      "choices": [
+        { "id": "a", "text": "선지 A" },
+        { "id": "b", "text": "선지 B" },
+        { "id": "c", "text": "선지 C", "code": true },
+        { "id": "d", "text": "선지 D" },
+        { "id": "e", "text": "선지 E" }
+      ],
+      "correctAnswer": ["a", "c"],
+      "explanation": "해설을 작성합니다.",
+      "chapter": "6과",
+      "sourcePage": "6과 p.12",
+      "tags": ["professor-style", "review", "ppt-wording"]
+    }
+  ]
+}
