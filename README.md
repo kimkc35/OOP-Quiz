@@ -1,5 +1,9 @@
 # Java Quiz Practice
 
+[**6문제 체험하기 ↗**](https://kimkc35.github.io/OOP-Quiz/) · [구조 설계](ARCHITECTURE.md)
+
+복수 정답 문제를 틀렸을 때 **잘못 고른 보기**와 **놓친 정답**을 따로 표시합니다. 전체 풀기에서 문제를 제출한 뒤 홈으로 돌아가 오답만 다시 풀어 보세요. 오답은 같은 브라우저에 저장됩니다.
+
 교수님 Java 퀴즈 형식에 맞춰 연습하기 위한 React + Vite + TypeScript 정적 웹앱입니다. 서버, DB, 로그인 없이 GitHub Pages에서 동작합니다.
 
 ## 핵심 구조
@@ -92,7 +96,7 @@ npm run build
 
 1. GitHub 저장소에 이 프로젝트를 push
 2. 저장소 **Settings → Pages → Source**를 `GitHub Actions`로 선택
-3. `main` 브랜치에 push하면 `.github/workflows/deploy.yml`이 자동 실행
+3. `master` 브랜치에 push하면 `.github/workflows/deploy.yml`이 자동 실행
 4. `npm run build` 과정에서 문제 index도 자동 재생성
 
 Vite `base`는 `./`, 라우터는 `HashRouter`를 사용하므로 `https://username.github.io/repo-name/#/quiz/...` 형태로 안전하게 동작합니다.
@@ -106,3 +110,4 @@ Vite `base`는 `./`, 라우터는 `HashRouter`를 사용하므로 `https://usern
 - `docs/ARCHITECTURE.md`: 데이터 흐름, 상태 관리, localStorage, 채점 규칙
 - `docs/question-template.json.example`: 새 문제 세트 작성 템플릿
 - `docs/java-quiz-style-analysis.md`: 이번 프로젝트의 교수님 출제 방식 기준 문서
+
